@@ -44,6 +44,11 @@ Projets personnels couvrant .NET, Python, Android, Docker, trading, machine lear
 [![vuejs.assurance](https://img.shields.io/badge/vuejs.assurance-F0DB4F?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/venantvr/vuejs.assurance) <sup>public</sup>
 *JavaScript* — Application Vue 3 + Pinia (100 % locale, IndexedDB / bundle IIFE) pour construire la chronologie d'un sinistre, gérer le bordereau de pièces justificatives et générer le courrier à l'assureur.
 
+### Architecture et documentation
+
+[![Python.Arc42.Mkdocs](https://img.shields.io/badge/Python.Arc42.Mkdocs-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.Arc42.Mkdocs) <sup>privé</sup>
+*Python / MkDocs Material* — Portail Docs-as-Code documentant l'architecture d'une plateforme fictive de conciergerie médicale (MediConcierge) : 12 sections arc42, diagrammes C4 en Mermaid, ADR (MADR) et runbook.
+
 ### Android archivé
 
 [![Android.BootCompletedPermissionSetter](https://img.shields.io/badge/Android.BootCompletedPermissionSetter-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://github.com/venantvr/Android.BootCompletedPermissionSetter) <sup>public / archivé</sup>
