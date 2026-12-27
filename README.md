@@ -51,19 +51,12 @@ Projets personnels couvrant .NET, Python, Android, Docker, trading, machine lear
 [![vuejs.assurance](https://img.shields.io/badge/vuejs.assurance-F0DB4F?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/venantvr/vuejs.assurance) <sup>public</sup>
 *JavaScript* — Application Vue 3 + Pinia (100 % locale, IndexedDB / bundle IIFE) pour construire la chronologie d'un sinistre, gérer le bordereau de pièces justificatives et générer le courrier à l'assureur.
 
-### Android
+### Android archivé
 
-[![Android.BootCompletedPermissionSetter](https://img.shields.io/badge/Android.BootCompletedPermissionSetter-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://github.com/venantvr/Android.BootCompletedPermissionSetter) <sup>public</sup>
-*Kotlin* — App Android pour configurer la permission BOOT_COMPLETED.
-
-[![Android.RunInBackgroundPermissionSetter](https://img.shields.io/badge/Android.RunInBackgroundPermissionSetter-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://github.com/venantvr/Android.RunInBackgroundPermissionSetter) <sup>public</sup>
-*Kotlin* — App Android pour configurer la permission RUN_IN_BACKGROUND.
-
-[![Android.WifiHotspotOnCharge](https://img.shields.io/badge/Android.WifiHotspotOnCharge-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/venantvr/Android.WifiHotspotOnCharge) <sup>public</sup>
-*Java* — App Android pour activer le hotspot WiFi lors de la charge.
-
-[![Android.Net.Mapper](https://img.shields.io/badge/Android.Net.Mapper-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/venantvr/Android.Net.Mapper) <sup>public</sup>
-*Java* — Android network scanner app inspired by nmap - Multi-threaded host discovery, port scanning, OUI lookup, Material3 dark UI.
+[![Android.BootCompletedPermissionSetter](https://img.shields.io/badge/Android.BootCompletedPermissionSetter-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://github.com/venantvr/Android.BootCompletedPermissionSetter) <sup>public / archivé</sup>
+[![Android.Net.Mapper](https://img.shields.io/badge/Android.Net.Mapper-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/venantvr/Android.Net.Mapper) <sup>public / archivé</sup>
+[![Android.RunInBackgroundPermissionSetter](https://img.shields.io/badge/Android.RunInBackgroundPermissionSetter-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://github.com/venantvr/Android.RunInBackgroundPermissionSetter) <sup>public / archivé</sup>
+[![Android.WifiHotspotOnCharge](https://img.shields.io/badge/Android.WifiHotspotOnCharge-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/venantvr/Android.WifiHotspotOnCharge) <sup>public / archivé</sup>
 
 ### Utilitaires Python
 
@@ -152,6 +145,6 @@ Projets personnels couvrant .NET, Python, Android, Docker, trading, machine lear
 - **Python** pour la sécurité, l'IA/LLM (MCP, Playwright), le ML, le trading et les utilitaires
 - **Vue 3 / JavaScript** pour les applications web locales et extensions
 - **C# / .NET** *(archivé)* pour les architectures DDD, patterns et microservices
-- **Kotlin / Java** pour les applications Android
+- **Kotlin / Java** *(archivé)* pour les applications Android
 - **Rust** pour les services réseau et utilitaires
 - **Docker** pour les environnements de développement conteneurisés
