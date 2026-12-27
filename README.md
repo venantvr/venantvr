@@ -90,49 +90,9 @@ Projets personnels couvrant .NET, Python, Android, Docker, trading, machine lear
 [![ChefDk.IDE.Docker](https://img.shields.io/badge/ChefDk.IDE.Docker-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/venantvr/ChefDk.IDE.Docker) <sup>public</sup>
 *Shell* — IDE ChefDK sous Docker.
 
-[![DotNetCore.IDE.Docker](https://img.shields.io/badge/DotNetCore.IDE.Docker-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/venantvr/DotNetCore.IDE.Docker) <sup>public</sup>
-*Shell* — IDE .NET Core sous Docker.
-
-[![DotNetCore.Rider](https://img.shields.io/badge/DotNetCore.Rider-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/venantvr/DotNetCore.Rider) <sup>public</sup>
-*Shell / Emacs Lisp* — JetBrains Rider sous Docker.
-
-[![DotNetCore.VsCode.Docker](https://img.shields.io/badge/DotNetCore.VsCode.Docker-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/DotNetCore.VsCode.Docker) <sup>public</sup>
-*C# / Docker* — VS Code sous Docker pour .NET Core.
-
-### .NET et C#
-
-[![AkkaSample](https://img.shields.io/badge/AkkaSample-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/AkkaSample) <sup>public</sup>
-*C# / Akka.NET* — Application réactive de trading avec le modèle acteur, CQRS et event sourcing.
-
-[![FlightsApp](https://img.shields.io/badge/FlightsApp-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/FlightsApp) <sup>public</sup>
-*C#* — Application Flights autour de l'approche DDD.
-
-[![Onion.Template](https://img.shields.io/badge/Onion.Template-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Onion.Template) <sup>public</sup>
-*C#* — Template d'architecture Onion pour .NET.
-
-[![Introspection.Lite](https://img.shields.io/badge/Introspection.Lite-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Introspection.Lite) <sup>public</sup>
-*C#* — Bibliothèque légère d'introspection .NET.
-
-[![Neo4jClient.Extension.DotNetCore.Fork](https://img.shields.io/badge/Neo4jClient.Extension-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Neo4jClient.Extension.DotNetCore.Fork) <sup>public</sup>
-*C#* — Extension Neo4jClient pour .NET Core (fork).
-
-[![Neo4j.Poc](https://img.shields.io/badge/Neo4j.Poc-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Neo4j.Poc) <sup>public</sup>
-*C#* — Proof of concept Neo4j avec .NET.
-
-[![DataDumper.Temp](https://img.shields.io/badge/DataDumper.Temp-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/DataDumper.Temp) <sup>public</sup>
-*C#* — Utilitaires de dump de données temporaires.
-
-[![OAuth.Mono](https://img.shields.io/badge/OAuth.Mono-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/OAuth.Mono) <sup>public</sup>
-*C#* — Implémentation OAuth pour Mono.
-
-[![WebApi.Configuration.Docker](https://img.shields.io/badge/WebApi.Configuration.Docker-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/WebApi.Configuration.Docker) <sup>public</sup>
-*C#* — Configuration de WebApi dans un conteneur Docker.
-
-[![WebApi.Mono](https://img.shields.io/badge/WebApi.Mono-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/WebApi.Mono) <sup>public</sup>
-*C#* — WebApi sous Mono.
-
 ### .NET archivé
 
+[![AkkaSample](https://img.shields.io/badge/AkkaSample-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/AkkaSample) <sup>public / archivé</sup>
 [![CSharp.Correlation](https://img.shields.io/badge/CSharp.Correlation-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/CSharp.Correlation) <sup>public / archivé</sup>
 [![CSharp.CustomCache](https://img.shields.io/badge/CSharp.CustomCache-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/CSharp.CustomCache) <sup>public / archivé</sup>
 [![CSharp.EchoHubSignalR](https://img.shields.io/badge/CSharp.EchoHubSignalR-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/CSharp.EchoHubSignalR) <sup>public / archivé</sup>
@@ -143,6 +103,21 @@ Projets personnels couvrant .NET, Python, Android, Docker, trading, machine lear
 [![CSharp.MicroLiteRetryPolicy](https://img.shields.io/badge/CSharp.MicroLiteRetryPolicy-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/CSharp.MicroLiteRetryPolicy) <sup>public / archivé</sup>
 [![CSharp.ServiceLocator](https://img.shields.io/badge/CSharp.ServiceLocator-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/CSharp.ServiceLocator) <sup>public / archivé</sup>
 [![CSharp.ValueObject](https://img.shields.io/badge/CSharp.ValueObject-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/CSharp.ValueObject) <sup>public / archivé</sup>
+[![DataDumper.Temp](https://img.shields.io/badge/DataDumper.Temp-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/DataDumper.Temp) <sup>public / archivé</sup>
+[![DotNetCore.IDE.Docker](https://img.shields.io/badge/DotNetCore.IDE.Docker-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/DotNetCore.IDE.Docker) <sup>public / archivé</sup>
+[![DotNetCore.Rider](https://img.shields.io/badge/DotNetCore.Rider-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/DotNetCore.Rider) <sup>public / archivé</sup>
+[![DotNetCore.VsCode.Docker](https://img.shields.io/badge/DotNetCore.VsCode.Docker-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/DotNetCore.VsCode.Docker) <sup>public / archivé</sup>
+[![FlightsApp](https://img.shields.io/badge/FlightsApp-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/FlightsApp) <sup>public / archivé</sup>
+[![Introspection.Lite](https://img.shields.io/badge/Introspection.Lite-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Introspection.Lite) <sup>public / archivé</sup>
+[![Mock.Data.tt](https://img.shields.io/badge/Mock.Data.tt-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Mock.Data.tt) <sup>public / archivé</sup>
+[![Neo4j.Poc](https://img.shields.io/badge/Neo4j.Poc-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Neo4j.Poc) <sup>public / archivé</sup>
+[![Neo4j.Tools.Read](https://img.shields.io/badge/Neo4j.Tools.Read-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Neo4j.Tools.Read) <sup>public / archivé</sup>
+[![Neo4j.Tools.Write](https://img.shields.io/badge/Neo4j.Tools.Write-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Neo4j.Tools.Write) <sup>public / archivé</sup>
+[![Neo4jClient.Extension](https://img.shields.io/badge/Neo4jClient.Extension-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Neo4jClient.Extension.DotNetCore.Fork) <sup>public / archivé</sup>
+[![OAuth.Mono](https://img.shields.io/badge/OAuth.Mono-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/OAuth.Mono) <sup>public / archivé</sup>
+[![Onion.Template](https://img.shields.io/badge/Onion.Template-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Onion.Template) <sup>public / archivé</sup>
+[![WebApi.Configuration.Docker](https://img.shields.io/badge/WebApi.Configuration.Docker-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/WebApi.Configuration.Docker) <sup>public / archivé</sup>
+[![WebApi.Mono](https://img.shields.io/badge/WebApi.Mono-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/WebApi.Mono) <sup>public / archivé</sup>
 
 ### JavaScript et Node.js
 
@@ -158,15 +133,6 @@ Projets personnels couvrant .NET, Python, Android, Docker, trading, machine lear
 
 [![i2p-java17](https://img.shields.io/badge/i2p--java17-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/venantvr/i2p-java17) <sup>public</sup>
 *Shell / Docker* — Image Docker du routeur I2P avec Java 17.
-
-[![Mock.Data.tt](https://img.shields.io/badge/Mock.Data.tt-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Mock.Data.tt) <sup>public</sup>
-*T4 Template* — Template T4 pour la génération de données de test.
-
-[![Neo4j.Tools.Read](https://img.shields.io/badge/Neo4j.Tools.Read-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Neo4j.Tools.Read) <sup>public</sup>
-*C#* — Utilitaires de lecture Neo4j.
-
-[![Neo4j.Tools.Write](https://img.shields.io/badge/Neo4j.Tools.Write-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Neo4j.Tools.Write) <sup>public</sup>
-*C#* — Utilitaires d'écriture Neo4j.
 
 [![OpenShift-Diy-Part-1](https://img.shields.io/badge/OpenShift--Diy--Part--1-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/venantvr/OpenShift-Diy-Part-1) <sup>public</sup>
 [![OpenShift-Diy-Part-2](https://img.shields.io/badge/OpenShift--Diy--Part--2-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/venantvr/OpenShift-Diy-Part-2) <sup>public</sup>
@@ -185,7 +151,7 @@ Projets personnels couvrant .NET, Python, Android, Docker, trading, machine lear
 
 - **Python** pour la sécurité, l'IA/LLM (MCP, Playwright), le ML, le trading et les utilitaires
 - **Vue 3 / JavaScript** pour les applications web locales et extensions
-- **C# / .NET** pour les architectures DDD, patterns et microservices
+- **C# / .NET** *(archivé)* pour les architectures DDD, patterns et microservices
 - **Kotlin / Java** pour les applications Android
 - **Rust** pour les services réseau et utilitaires
 - **Docker** pour les environnements de développement conteneurisés
