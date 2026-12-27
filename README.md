@@ -6,118 +6,118 @@ Projets personnels couvrant .NET, Python, Android, Docker, trading, machine lear
 
 ### Sécurité et analyse
 
-[![Python.PHP.Whitebox](https://img.shields.io/badge/Python.PHP.Whitebox-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.PHP.Whitebox) <sup>public</sup>
+[![Python.PHP.Whitebox](badges/Python.PHP.Whitebox.svg)](https://github.com/venantvr/Python.PHP.Whitebox) <sup>public</sup>
 *Python / tree-sitter* — Scanner de sécurité PHP white-box : taint analysis, 16 détecteurs de vulnérabilités (SQLi, XSS, RCE, SSRF...), rapports SARIF/HTML/terminal.
 
-[![Python.VirtualBox.Web](https://img.shields.io/badge/Python.VirtualBox.Web-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.VirtualBox.Web) <sup>public</sup>
+[![Python.VirtualBox.Web](badges/Python.VirtualBox.Web.svg)](https://github.com/venantvr/Python.VirtualBox.Web) <sup>public</sup>
 *Python* — Interface web pour VirtualBox, gestion de VMs VulnHub pour labs de sécurité.
 
 ### Trading et crypto archivé
 
-[![Python.Blockchain](https://img.shields.io/badge/Python.Blockchain-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.Blockchain) <sup>public / archivé</sup>
-[![Python.Candlesticks](https://img.shields.io/badge/Python.Candlesticks-F0DB4F?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/venantvr/Python.Candlesticks) <sup>public / archivé</sup>
-[![Python.Rsi.Apprentissage](https://img.shields.io/badge/Python.Rsi.Apprentissage-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.Rsi.Apprentissage) <sup>public / archivé</sup>
-[![Python.Rsi.Framework](https://img.shields.io/badge/Python.Rsi.Framework-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.Rsi.Framework) <sup>public / archivé</sup>
+[![Python.Blockchain](badges/Python.Blockchain.svg)](https://github.com/venantvr/Python.Blockchain) <sup>public / archivé</sup>
+[![Python.Candlesticks](badges/Python.Candlesticks.svg)](https://github.com/venantvr/Python.Candlesticks) <sup>public / archivé</sup>
+[![Python.Rsi.Apprentissage](badges/Python.Rsi.Apprentissage.svg)](https://github.com/venantvr/Python.Rsi.Apprentissage) <sup>public / archivé</sup>
+[![Python.Rsi.Framework](badges/Python.Rsi.Framework.svg)](https://github.com/venantvr/Python.Rsi.Framework) <sup>public / archivé</sup>
 
 ### Intelligence artificielle et ML
 
-[![Python.Diarization](https://img.shields.io/badge/Python.Diarization-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.Diarization) <sup>public</sup>
+[![Python.Diarization](badges/Python.Diarization.svg)](https://github.com/venantvr/Python.Diarization) <sup>public</sup>
 *Python* — Diarisation de locuteurs (speaker diarization).
 
-[![Python.Test.LLM](https://img.shields.io/badge/Python.Test.LLM-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.Test.LLM) <sup>public</sup>
+[![Python.Test.LLM](badges/Python.Test.LLM.svg)](https://github.com/venantvr/Python.Test.LLM) <sup>public</sup>
 *Python* — Tests et expérimentations avec des LLM.
 
-[![venantvr-neural-style-tf-1](https://img.shields.io/badge/neural--style--tf--1-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://github.com/venantvr/venantvr-neural-style-tf-1) <sup>public</sup>
+[![venantvr-neural-style-tf-1](badges/venantvr-neural-style-tf-1.svg)](https://github.com/venantvr/venantvr-neural-style-tf-1) <sup>public</sup>
 *C++ / TensorFlow* — Transfert de style neuronal (fork).
 
-[![venantvr-neural-style-tf-2](https://img.shields.io/badge/neural--style--tf--2-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://github.com/venantvr/venantvr-neural-style-tf-2) <sup>public</sup>
+[![venantvr-neural-style-tf-2](badges/venantvr-neural-style-tf-2.svg)](https://github.com/venantvr/venantvr-neural-style-tf-2) <sup>public</sup>
 *Jupyter Notebook / TensorFlow* — Transfert de style neuronal en notebook.
 
-[![Python.SQL.MCP](https://img.shields.io/badge/Python.SQL.MCP-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.SQL.MCP) <sup>public</sup>
+[![Python.SQL.MCP](badges/Python.SQL.MCP.svg)](https://github.com/venantvr/Python.SQL.MCP) <sup>public</sup>
 *Python* — Serveur MCP Python en lecture seule (stdio) exposant une base MySQL 8.4 Sakila sous Docker à un agent IA (VS Code, Claude Code, Antigravity) avec utilisateur cloisonné.
 
-[![Python.Playwright.Spider](https://img.shields.io/badge/Python.Playwright.Spider-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.Playwright.Spider) <sup>public</sup>
+[![Python.Playwright.Spider](badges/Python.Playwright.Spider.svg)](https://github.com/venantvr/Python.Playwright.Spider) <sup>public</sup>
 *Python / Playwright* — `webgrab` : aspirateur web Playwright (Chromium) extrayant le contenu principal d'un sous-site en Markdown propre guidé par les styles calculés, avec reprise SQLite et chunks JSONL pour RAG.
 
 ### Gestion de sinistres
 
-[![vuejs.assurance](https://img.shields.io/badge/vuejs.assurance-F0DB4F?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/venantvr/vuejs.assurance) <sup>public</sup>
+[![vuejs.assurance](badges/vuejs.assurance.svg)](https://github.com/venantvr/vuejs.assurance) <sup>public</sup>
 *JavaScript* — Application Vue 3 + Pinia (100 % locale, IndexedDB / bundle IIFE) pour construire la chronologie d'un sinistre, gérer le bordereau de pièces justificatives et générer le courrier à l'assureur.
 
 ### Architecture et documentation
 
-[![Python.Arc42.Mkdocs](https://img.shields.io/badge/Python.Arc42.Mkdocs-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.Arc42.Mkdocs) <sup>privé</sup>
+[![Python.Arc42.Mkdocs](badges/Python.Arc42.Mkdocs.svg)](https://github.com/venantvr/Python.Arc42.Mkdocs) <sup>privé</sup>
 *Python / MkDocs Material* — Portail Docs-as-Code documentant l'architecture d'une plateforme fictive de conciergerie médicale (MediConcierge) : 12 sections arc42, diagrammes C4 en Mermaid, ADR (MADR) et runbook.
 
 ### Android archivé
 
-[![Android.BootCompletedPermissionSetter](https://img.shields.io/badge/Android.BootCompletedPermissionSetter-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://github.com/venantvr/Android.BootCompletedPermissionSetter) <sup>public / archivé</sup>
-[![Android.Net.Mapper](https://img.shields.io/badge/Android.Net.Mapper-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/venantvr/Android.Net.Mapper) <sup>public / archivé</sup>
-[![Android.RunInBackgroundPermissionSetter](https://img.shields.io/badge/Android.RunInBackgroundPermissionSetter-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://github.com/venantvr/Android.RunInBackgroundPermissionSetter) <sup>public / archivé</sup>
-[![Android.WifiHotspotOnCharge](https://img.shields.io/badge/Android.WifiHotspotOnCharge-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/venantvr/Android.WifiHotspotOnCharge) <sup>public / archivé</sup>
+[![Android.BootCompletedPermissionSetter](badges/Android.BootCompletedPermissionSetter.svg)](https://github.com/venantvr/Android.BootCompletedPermissionSetter) <sup>public / archivé</sup>
+[![Android.Net.Mapper](badges/Android.Net.Mapper.svg)](https://github.com/venantvr/Android.Net.Mapper) <sup>public / archivé</sup>
+[![Android.RunInBackgroundPermissionSetter](badges/Android.RunInBackgroundPermissionSetter.svg)](https://github.com/venantvr/Android.RunInBackgroundPermissionSetter) <sup>public / archivé</sup>
+[![Android.WifiHotspotOnCharge](badges/Android.WifiHotspotOnCharge.svg)](https://github.com/venantvr/Android.WifiHotspotOnCharge) <sup>public / archivé</sup>
 
 ### Utilitaires Python
 
-[![Python.Docker.Ui](https://img.shields.io/badge/Python.Docker.Ui-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.Docker.Ui) <sup>public</sup>
+[![Python.Docker.Ui](badges/Python.Docker.Ui.svg)](https://github.com/venantvr/Python.Docker.Ui) <sup>public</sup>
 *Python* — Interface minimaliste de gestion Docker.
 
-[![Python.VsCode.Interface](https://img.shields.io/badge/Python.VsCode.Interface-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.VsCode.Interface) <sup>public</sup>
+[![Python.VsCode.Interface](badges/Python.VsCode.Interface.svg)](https://github.com/venantvr/Python.VsCode.Interface) <sup>public</sup>
 *Python / WebSocket* — Interface WebSocket pour Visual Studio Code.
 
 ### Environnements Docker archivés
 
-[![Atom.IDE.Docker](https://img.shields.io/badge/Atom.IDE.Docker-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/venantvr/Atom.IDE.Docker) <sup>public / archivé</sup>
-[![Browser.Chrome.Selenium.XDebug.Docker](https://img.shields.io/badge/Browser.Chrome.Selenium.XDebug.Docker-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/venantvr/Browser.Chrome.Selenium.XDebug.Docker) <sup>public / archivé</sup>
-[![Browser.Firefox.Selenium.XDebug.Docker](https://img.shields.io/badge/Browser.Firefox.Selenium.XDebug.Docker-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/venantvr/Browser.Firefox.Selenium.XDebug.Docker) <sup>public / archivé</sup>
-[![Browser.Firefox.XDebug.Docker](https://img.shields.io/badge/Browser.Firefox.XDebug.Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://github.com/venantvr/Browser.Firefox.XDebug.Docker) <sup>public / archivé</sup>
-[![ChefDk.IDE.Docker](https://img.shields.io/badge/ChefDk.IDE.Docker-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/venantvr/ChefDk.IDE.Docker) <sup>public / archivé</sup>
+[![Atom.IDE.Docker](badges/Atom.IDE.Docker.svg)](https://github.com/venantvr/Atom.IDE.Docker) <sup>public / archivé</sup>
+[![Browser.Chrome.Selenium.XDebug.Docker](badges/Browser.Chrome.Selenium.XDebug.Docker.svg)](https://github.com/venantvr/Browser.Chrome.Selenium.XDebug.Docker) <sup>public / archivé</sup>
+[![Browser.Firefox.Selenium.XDebug.Docker](badges/Browser.Firefox.Selenium.XDebug.Docker.svg)](https://github.com/venantvr/Browser.Firefox.Selenium.XDebug.Docker) <sup>public / archivé</sup>
+[![Browser.Firefox.XDebug.Docker](badges/Browser.Firefox.XDebug.Docker.svg)](https://github.com/venantvr/Browser.Firefox.XDebug.Docker) <sup>public / archivé</sup>
+[![ChefDk.IDE.Docker](badges/ChefDk.IDE.Docker.svg)](https://github.com/venantvr/ChefDk.IDE.Docker) <sup>public / archivé</sup>
 
 ### .NET archivé
 
-[![AkkaSample](https://img.shields.io/badge/AkkaSample-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/AkkaSample) <sup>public / archivé</sup>
-[![CSharp.Correlation](https://img.shields.io/badge/CSharp.Correlation-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/CSharp.Correlation) <sup>public / archivé</sup>
-[![CSharp.CustomCache](https://img.shields.io/badge/CSharp.CustomCache-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/CSharp.CustomCache) <sup>public / archivé</sup>
-[![CSharp.EchoHubSignalR](https://img.shields.io/badge/CSharp.EchoHubSignalR-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/CSharp.EchoHubSignalR) <sup>public / archivé</sup>
-[![CSharp.FreeMi](https://img.shields.io/badge/CSharp.FreeMi-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/CSharp.FreeMi) <sup>public / archivé</sup>
-[![CSharp.GeoCoding](https://img.shields.io/badge/CSharp.GeoCoding-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/CSharp.GeoCoding) <sup>public / archivé</sup>
-[![CSharp.Kata.Fibonacci](https://img.shields.io/badge/CSharp.Kata.Fibonacci-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/CSharp.Kata.Fibonacci) <sup>public / archivé</sup>
-[![CSharp.Messaging](https://img.shields.io/badge/CSharp.Messaging-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/CSharp.Messaging) <sup>public / archivé</sup>
-[![CSharp.MicroLiteRetryPolicy](https://img.shields.io/badge/CSharp.MicroLiteRetryPolicy-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/CSharp.MicroLiteRetryPolicy) <sup>public / archivé</sup>
-[![CSharp.ServiceLocator](https://img.shields.io/badge/CSharp.ServiceLocator-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/CSharp.ServiceLocator) <sup>public / archivé</sup>
-[![CSharp.ValueObject](https://img.shields.io/badge/CSharp.ValueObject-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/CSharp.ValueObject) <sup>public / archivé</sup>
-[![DataDumper.Temp](https://img.shields.io/badge/DataDumper.Temp-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/DataDumper.Temp) <sup>public / archivé</sup>
-[![DotNetCore.IDE.Docker](https://img.shields.io/badge/DotNetCore.IDE.Docker-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/DotNetCore.IDE.Docker) <sup>public / archivé</sup>
-[![DotNetCore.Rider](https://img.shields.io/badge/DotNetCore.Rider-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/DotNetCore.Rider) <sup>public / archivé</sup>
-[![DotNetCore.VsCode.Docker](https://img.shields.io/badge/DotNetCore.VsCode.Docker-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/DotNetCore.VsCode.Docker) <sup>public / archivé</sup>
-[![FlightsApp](https://img.shields.io/badge/FlightsApp-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/FlightsApp) <sup>public / archivé</sup>
-[![Introspection.Lite](https://img.shields.io/badge/Introspection.Lite-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Introspection.Lite) <sup>public / archivé</sup>
-[![Mock.Data.tt](https://img.shields.io/badge/Mock.Data.tt-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Mock.Data.tt) <sup>public / archivé</sup>
-[![Neo4j.Poc](https://img.shields.io/badge/Neo4j.Poc-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Neo4j.Poc) <sup>public / archivé</sup>
-[![Neo4j.Tools.Read](https://img.shields.io/badge/Neo4j.Tools.Read-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Neo4j.Tools.Read) <sup>public / archivé</sup>
-[![Neo4j.Tools.Write](https://img.shields.io/badge/Neo4j.Tools.Write-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Neo4j.Tools.Write) <sup>public / archivé</sup>
-[![Neo4jClient.Extension](https://img.shields.io/badge/Neo4jClient.Extension-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Neo4jClient.Extension.DotNetCore.Fork) <sup>public / archivé</sup>
-[![OAuth.Mono](https://img.shields.io/badge/OAuth.Mono-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/OAuth.Mono) <sup>public / archivé</sup>
-[![Onion.Template](https://img.shields.io/badge/Onion.Template-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/Onion.Template) <sup>public / archivé</sup>
-[![WebApi.Configuration.Docker](https://img.shields.io/badge/WebApi.Configuration.Docker-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/WebApi.Configuration.Docker) <sup>public / archivé</sup>
-[![WebApi.Mono](https://img.shields.io/badge/WebApi.Mono-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/venantvr/WebApi.Mono) <sup>public / archivé</sup>
+[![AkkaSample](badges/AkkaSample.svg)](https://github.com/venantvr/AkkaSample) <sup>public / archivé</sup>
+[![CSharp.Correlation](badges/CSharp.Correlation.svg)](https://github.com/venantvr/CSharp.Correlation) <sup>public / archivé</sup>
+[![CSharp.CustomCache](badges/CSharp.CustomCache.svg)](https://github.com/venantvr/CSharp.CustomCache) <sup>public / archivé</sup>
+[![CSharp.EchoHubSignalR](badges/CSharp.EchoHubSignalR.svg)](https://github.com/venantvr/CSharp.EchoHubSignalR) <sup>public / archivé</sup>
+[![CSharp.FreeMi](badges/CSharp.FreeMi.svg)](https://github.com/venantvr/CSharp.FreeMi) <sup>public / archivé</sup>
+[![CSharp.GeoCoding](badges/CSharp.GeoCoding.svg)](https://github.com/venantvr/CSharp.GeoCoding) <sup>public / archivé</sup>
+[![CSharp.Kata.Fibonacci](badges/CSharp.Kata.Fibonacci.svg)](https://github.com/venantvr/CSharp.Kata.Fibonacci) <sup>public / archivé</sup>
+[![CSharp.Messaging](badges/CSharp.Messaging.svg)](https://github.com/venantvr/CSharp.Messaging) <sup>public / archivé</sup>
+[![CSharp.MicroLiteRetryPolicy](badges/CSharp.MicroLiteRetryPolicy.svg)](https://github.com/venantvr/CSharp.MicroLiteRetryPolicy) <sup>public / archivé</sup>
+[![CSharp.ServiceLocator](badges/CSharp.ServiceLocator.svg)](https://github.com/venantvr/CSharp.ServiceLocator) <sup>public / archivé</sup>
+[![CSharp.ValueObject](badges/CSharp.ValueObject.svg)](https://github.com/venantvr/CSharp.ValueObject) <sup>public / archivé</sup>
+[![DataDumper.Temp](badges/DataDumper.Temp.svg)](https://github.com/venantvr/DataDumper.Temp) <sup>public / archivé</sup>
+[![DotNetCore.IDE.Docker](badges/DotNetCore.IDE.Docker.svg)](https://github.com/venantvr/DotNetCore.IDE.Docker) <sup>public / archivé</sup>
+[![DotNetCore.Rider](badges/DotNetCore.Rider.svg)](https://github.com/venantvr/DotNetCore.Rider) <sup>public / archivé</sup>
+[![DotNetCore.VsCode.Docker](badges/DotNetCore.VsCode.Docker.svg)](https://github.com/venantvr/DotNetCore.VsCode.Docker) <sup>public / archivé</sup>
+[![FlightsApp](badges/FlightsApp.svg)](https://github.com/venantvr/FlightsApp) <sup>public / archivé</sup>
+[![Introspection.Lite](badges/Introspection.Lite.svg)](https://github.com/venantvr/Introspection.Lite) <sup>public / archivé</sup>
+[![Mock.Data.tt](badges/Mock.Data.tt.svg)](https://github.com/venantvr/Mock.Data.tt) <sup>public / archivé</sup>
+[![Neo4j.Poc](badges/Neo4j.Poc.svg)](https://github.com/venantvr/Neo4j.Poc) <sup>public / archivé</sup>
+[![Neo4j.Tools.Read](badges/Neo4j.Tools.Read.svg)](https://github.com/venantvr/Neo4j.Tools.Read) <sup>public / archivé</sup>
+[![Neo4j.Tools.Write](badges/Neo4j.Tools.Write.svg)](https://github.com/venantvr/Neo4j.Tools.Write) <sup>public / archivé</sup>
+[![Neo4jClient.Extension](badges/Neo4jClient.Extension.svg)](https://github.com/venantvr/Neo4jClient.Extension.DotNetCore.Fork) <sup>public / archivé</sup>
+[![OAuth.Mono](badges/OAuth.Mono.svg)](https://github.com/venantvr/OAuth.Mono) <sup>public / archivé</sup>
+[![Onion.Template](badges/Onion.Template.svg)](https://github.com/venantvr/Onion.Template) <sup>public / archivé</sup>
+[![WebApi.Configuration.Docker](badges/WebApi.Configuration.Docker.svg)](https://github.com/venantvr/WebApi.Configuration.Docker) <sup>public / archivé</sup>
+[![WebApi.Mono](badges/WebApi.Mono.svg)](https://github.com/venantvr/WebApi.Mono) <sup>public / archivé</sup>
 
 ### JavaScript et Node.js
 
-[![JS.VsCode.Extension](https://img.shields.io/badge/JS.VsCode.Extension-F0DB4F?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/venantvr/JS.VsCode.Extension) <sup>public</sup>
+[![JS.VsCode.Extension](badges/JS.VsCode.Extension.svg)](https://github.com/venantvr/JS.VsCode.Extension) <sup>public</sup>
 *JavaScript* — Extension VS Code de test.
 
 ### Rust
 
-[![Rust.WOL.Services](https://img.shields.io/badge/Rust.WOL.Services-CE422B?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/venantvr/Rust.WOL.Services) <sup>public</sup>
+[![Rust.WOL.Services](badges/Rust.WOL.Services.svg)](https://github.com/venantvr/Rust.WOL.Services) <sup>public</sup>
 *Rust / Shell* — Service Wake-on-LAN.
 
 ### Divers
 
-[![i2p-java17](https://img.shields.io/badge/i2p--java17-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/venantvr/i2p-java17) <sup>public</sup>
+[![i2p-java17](badges/i2p-java17.svg)](https://github.com/venantvr/i2p-java17) <sup>public</sup>
 *Shell / Docker* — Image Docker du routeur I2P avec Java 17.
 
-[![OpenShift-Diy-Part-1](https://img.shields.io/badge/OpenShift--Diy--Part--1-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/venantvr/OpenShift-Diy-Part-1) <sup>public / archivé</sup>
-[![OpenShift-Diy-Part-2](https://img.shields.io/badge/OpenShift--Diy--Part--2-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/venantvr/OpenShift-Diy-Part-2) <sup>public / archivé</sup>
+[![OpenShift-Diy-Part-1](badges/OpenShift-Diy-Part-1.svg)](https://github.com/venantvr/OpenShift-Diy-Part-1) <sup>public / archivé</sup>
+[![OpenShift-Diy-Part-2](badges/OpenShift-Diy-Part-2.svg)](https://github.com/venantvr/OpenShift-Diy-Part-2) <sup>public / archivé</sup>
 
 *Proof of concept de déploiement sur OpenShift.*
 
