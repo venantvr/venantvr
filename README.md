@@ -12,19 +12,12 @@ Projets personnels couvrant .NET, Python, Android, Docker, trading, machine lear
 [![Python.VirtualBox.Web](https://img.shields.io/badge/Python.VirtualBox.Web-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.VirtualBox.Web) <sup>public</sup>
 *Python* — Interface web pour VirtualBox, gestion de VMs VulnHub pour labs de sécurité.
 
-### Trading et crypto
+### Trading et crypto archivé
 
-[![Python.Rsi.Framework](https://img.shields.io/badge/Python.Rsi.Framework-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.Rsi.Framework) <sup>public</sup>
-*Python* — Framework de trading basé sur l'indicateur RSI.
-
-[![Python.Rsi.Apprentissage](https://img.shields.io/badge/Python.Rsi.Apprentissage-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.Rsi.Apprentissage) <sup>public</sup>
-*Python / scikit-learn* — Apprentissage automatique appliqué à l'indicateur RSI.
-
-[![Python.Candlesticks](https://img.shields.io/badge/Python.Candlesticks-F0DB4F?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/venantvr/Python.Candlesticks) <sup>public</sup>
-*JavaScript* — Visualisation et analyse de chandeliers japonais.
-
-[![Python.Blockchain](https://img.shields.io/badge/Python.Blockchain-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.Blockchain) <sup>public</sup>
-*Python* — Implémentation minimaliste d'une blockchain.
+[![Python.Blockchain](https://img.shields.io/badge/Python.Blockchain-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.Blockchain) <sup>public / archivé</sup>
+[![Python.Candlesticks](https://img.shields.io/badge/Python.Candlesticks-F0DB4F?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/venantvr/Python.Candlesticks) <sup>public / archivé</sup>
+[![Python.Rsi.Apprentissage](https://img.shields.io/badge/Python.Rsi.Apprentissage-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.Rsi.Apprentissage) <sup>public / archivé</sup>
+[![Python.Rsi.Framework](https://img.shields.io/badge/Python.Rsi.Framework-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.Rsi.Framework) <sup>public / archivé</sup>
 
 ### Intelligence artificielle et ML
 
@@ -142,7 +135,7 @@ Projets personnels couvrant .NET, Python, Android, Docker, trading, machine lear
 
 [![Stack](https://skillicons.dev/icons?i=python,js,vue,rust,cs,dotnet,kotlin,java,docker,linux,vscode,git&theme=dark)](https://skillicons.dev)
 
-- **Python** pour la sécurité, l'IA/LLM (MCP, Playwright), le ML, le trading et les utilitaires
+- **Python** pour la sécurité, l'IA/LLM (MCP, Playwright), le ML et les utilitaires
 - **Vue 3 / JavaScript** pour les applications web locales et extensions
 - **C# / .NET** *(archivé)* pour les architectures DDD, patterns et microservices
 - **Kotlin / Java** *(archivé)* pour les applications Android
