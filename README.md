@@ -59,22 +59,13 @@ Projets personnels couvrant .NET, Python, Android, Docker, trading, machine lear
 [![Python.VsCode.Interface](https://img.shields.io/badge/Python.VsCode.Interface-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr/Python.VsCode.Interface) <sup>public</sup>
 *Python / WebSocket* — Interface WebSocket pour Visual Studio Code.
 
-### Environnements Docker (IDE et navigateurs)
+### Environnements Docker archivés
 
-[![Browser.Firefox.XDebug.Docker](https://img.shields.io/badge/Browser.Firefox.XDebug.Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://github.com/venantvr/Browser.Firefox.XDebug.Docker) <sup>public</sup>
-*Dockerfile* — Firefox conteneurisé avec XDebug pour déboguer des applications PHP.
-
-[![Browser.Chrome.Selenium.XDebug.Docker](https://img.shields.io/badge/Browser.Chrome.Selenium.XDebug.Docker-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/venantvr/Browser.Chrome.Selenium.XDebug.Docker) <sup>public</sup>
-*Shell* — Chrome Selenium avec XDebug dans Docker.
-
-[![Browser.Firefox.Selenium.XDebug.Docker](https://img.shields.io/badge/Browser.Firefox.Selenium.XDebug.Docker-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/venantvr/Browser.Firefox.Selenium.XDebug.Docker) <sup>public</sup>
-*Java* — Firefox Selenium avec XDebug dans Docker.
-
-[![Atom.IDE.Docker](https://img.shields.io/badge/Atom.IDE.Docker-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/venantvr/Atom.IDE.Docker) <sup>public</sup>
-*Shell* — Image Docker pour l'IDE Atom.
-
-[![ChefDk.IDE.Docker](https://img.shields.io/badge/ChefDk.IDE.Docker-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/venantvr/ChefDk.IDE.Docker) <sup>public</sup>
-*Shell* — IDE ChefDK sous Docker.
+[![Atom.IDE.Docker](https://img.shields.io/badge/Atom.IDE.Docker-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/venantvr/Atom.IDE.Docker) <sup>public / archivé</sup>
+[![Browser.Chrome.Selenium.XDebug.Docker](https://img.shields.io/badge/Browser.Chrome.Selenium.XDebug.Docker-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/venantvr/Browser.Chrome.Selenium.XDebug.Docker) <sup>public / archivé</sup>
+[![Browser.Firefox.Selenium.XDebug.Docker](https://img.shields.io/badge/Browser.Firefox.Selenium.XDebug.Docker-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/venantvr/Browser.Firefox.Selenium.XDebug.Docker) <sup>public / archivé</sup>
+[![Browser.Firefox.XDebug.Docker](https://img.shields.io/badge/Browser.Firefox.XDebug.Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://github.com/venantvr/Browser.Firefox.XDebug.Docker) <sup>public / archivé</sup>
+[![ChefDk.IDE.Docker](https://img.shields.io/badge/ChefDk.IDE.Docker-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/venantvr/ChefDk.IDE.Docker) <sup>public / archivé</sup>
 
 ### .NET archivé
 
@@ -120,8 +111,8 @@ Projets personnels couvrant .NET, Python, Android, Docker, trading, machine lear
 [![i2p-java17](https://img.shields.io/badge/i2p--java17-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/venantvr/i2p-java17) <sup>public</sup>
 *Shell / Docker* — Image Docker du routeur I2P avec Java 17.
 
-[![OpenShift-Diy-Part-1](https://img.shields.io/badge/OpenShift--Diy--Part--1-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/venantvr/OpenShift-Diy-Part-1) <sup>public</sup>
-[![OpenShift-Diy-Part-2](https://img.shields.io/badge/OpenShift--Diy--Part--2-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/venantvr/OpenShift-Diy-Part-2) <sup>public</sup>
+[![OpenShift-Diy-Part-1](https://img.shields.io/badge/OpenShift--Diy--Part--1-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/venantvr/OpenShift-Diy-Part-1) <sup>public / archivé</sup>
+[![OpenShift-Diy-Part-2](https://img.shields.io/badge/OpenShift--Diy--Part--2-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/venantvr/OpenShift-Diy-Part-2) <sup>public / archivé</sup>
 
 *Proof of concept de déploiement sur OpenShift.*
 
