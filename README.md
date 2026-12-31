@@ -33,7 +33,7 @@ Projets personnels couvrant .NET, Python, Android, Docker, trading, machine lear
 [![venantvr-neural-style-tf-2](badges/venantvr-neural-style-tf-2.svg)](https://github.com/venantvr/venantvr-neural-style-tf-2) <sup>public</sup>
 *Jupyter Notebook / TensorFlow* — Transfert de style neuronal en notebook.
 
-[![Python.SQL.MCP](badges/Python.SQL.MCP.svg)](https://github.com/venantvr/Python.SQL.MCP) <sup>public</sup>
+[![Python.SQL.MCP](badges/Python.SQL.MCP.svg)](https://github.com/venantvr-careflow/Python.SQL.MCP) <sup>public</sup>
 *Python* — Serveur MCP Python en lecture seule (stdio) exposant une base MySQL 8.4 Sakila sous Docker à un agent IA (VS Code, Claude Code, Antigravity) avec utilisateur cloisonné.
 
 [![Python.Playwright.Spider](badges/Python.Playwright.Spider.svg)](https://github.com/venantvr/Python.Playwright.Spider) <sup>public</sup>
